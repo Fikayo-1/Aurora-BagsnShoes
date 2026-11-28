@@ -1,0 +1,12 @@
+{
+  "name": "aurora-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aurora Bags & Shoes — luxury marketplace prototype",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed-demo": "node scripts/seedDemo.js",
+    "clear-demo": "node scripts/clearDemo.js"
+  }
+}

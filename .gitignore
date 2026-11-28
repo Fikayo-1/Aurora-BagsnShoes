@@ -1,0 +1,3 @@
+node_modules/
+public/demo-seed.json
+.env
